@@ -6,6 +6,7 @@
 
 :root {
   --blue-rgb: 237 245 255;
+  --orange-rgb: 255 237 213;
   --green-rgb: 125 161 35;
 }
 
@@ -15,6 +16,10 @@ body {
 
 body:has(.card[data-color="blue"]:hover) {
   background-color: rgb(var(--blue-rgb) / 25%);
+}
+
+body:has(.card[data-color="orange"]:hover) {
+  background-color: rgb(var(--orange-rgb) / 25%);
 }
 
 body:has(.card[data-color="green"]:hover) {
@@ -38,6 +43,10 @@ body:has(.card[data-color="green"]:hover) {
     @apply bg-gradient-to-r from-[#00c6ff] to-[#0072ff] bg-clip-text text-transparent;
   }
 
+  .sunset-gradient_text {
+    @apply bg-gradient-to-r from-[#ff7e5f] to-[#feb47b] bg-clip-text text-transparent;
+  }
+
   .input {
     @apply bg-white border border-gray-200 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5 mt-2.5 font-normal shadow-card;
   }
@@ -47,7 +56,7 @@ body:has(.card[data-color="green"]:hover) {
   }
 
   .btn {
-    @apply text-white bg-gradient-to-r from-[#00c6ff] to-[#0072ff] focus:ring-4 focus:outline-none focus:ring-blue-300 font-medium rounded-lg text-sm w-full sm:w-auto px-5 py-2.5 text-center;
+    @apply text-white bg-gradient-to-r from-[#ff7e5f] to-[#feb47b] focus:ring-4 focus:outline-none focus:ring-orange-300 font-medium rounded-lg text-sm w-full sm:w-auto px-5 py-2.5 text-center;
   }
 
   .header {
@@ -63,11 +72,11 @@ body:has(.card[data-color="green"]:hover) {
   }
 
   .info-box {
-    @apply mx-5 relative flex text-white flex-col gap-3 max-w-2xl neo-brutalism-blue pt-4 pb-12 px-8;
+    @apply mx-5 relative flex text-white flex-col gap-3 max-w-2xl neo-brutalism-orange pt-4 pb-12 px-8;
   }
 
   .neo-btn {
-    @apply py-3 px-6 rounded-lg text-blue-500 text-center font-semibold sm:w-1/2 w-[90%] -bottom-5 absolute mx-auto right-0 left-0 flex justify-center items-center gap-3;
+    @apply py-3 px-6 rounded-lg text-orange-500 text-center font-semibold sm:w-1/2 w-[90%] -bottom-5 absolute mx-auto right-0 left-0 flex justify-center items-center gap-3;
   }
 
   .cta {
@@ -173,6 +182,15 @@ body:has(.card[data-color="green"]:hover) {
   border: #2b77e7;
   box-shadow: 0.6vmin 0.6vmin #336cc1, 1vmin 1vmin #0092db, 1vmin 1vmin #0092db,
     0.65vmin 1vmin #0092db, 1vmin 0.65vmin #0092db;
+}
+
+.neo-brutalism-orange {
+  background: #ff7e5f;
+  position: relative;
+  border-radius: 10px;
+  border: #ff7e5f;
+  box-shadow: 0.6vmin 0.6vmin #e06c50, 1vmin 1vmin #d15a3e, 1vmin 1vmin #d15a3e,
+    0.65vmin 1vmin #d15a3e, 1vmin 0.65vmin #d15a3e;
 }
 
 .neo-brutalism-white {
